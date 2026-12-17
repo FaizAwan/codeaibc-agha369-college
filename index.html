@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Northfield College — Learn. Lead. Serve.</title>
+<meta name="description" content="Northfield College: liberal arts, sciences and professional programmes on a single riverside campus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="Northfield College home">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M20 4 34 12v14L20 34 6 26V12z" fill="none" stroke="currentColor" stroke-width="2.5"/>
+        <path d="M13 19l7-5 7 5v8h-5v-5h-4v5h-5z" fill="currentColor"/>
+      </svg>
+      <span class="brand-name">Northfield College</span>
+    </a>
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#programmes">Programmes</a></li>
+        <li><a href="#faculty">Faculty</a></li>
+        <li><a href="#admissions">Admissions</a></li>
+        <li><a href="#news">News</a></li>
+      </ul>
+      <a class="btn btn-solid nav-cta" href="#contact">Enquire</a>
+    </nav>
+    <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+      <span class="menu-toggle-bar"></span>
+      <span class="menu-toggle-bar"></span>
+      <span class="menu-toggle-bar"></span>
+      <span class="visually-hidden">Menu</span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="hero-kicker">Established 1912 · Rivershire</p>
+        <h1 class="hero-title">A college where curiosity becomes a career.</h1>
+        <p class="hero-lede">Small classes, research from your first year, and a campus built for long conversations.</p>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#admissions">Apply for 2026 entry</a>
+          <a class="btn btn-ghost" href="#programmes">Browse programmes</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-panel">
+          <div class="hero-panel-row"><span>Undergraduates</span><strong>3,400</strong></div>
+          <div class="hero-panel-row"><span>Student to faculty ratio</span><strong>11 : 1</strong></div>
+          <div class="hero-panel-row"><span>Programmes</span><strong>42</strong></div>
+        </div>
+        <div class="hero-arch"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container split">
+      <div class="split-media" aria-hidden="true">
+        <div class="media-block block-a"></div>
+        <div class="media-block block-b"></div>
+      </div>
+      <div class="split-copy reveal">
+        <h2 class="section-title">A hundred years of teaching well.</h2>
+        <p>Northfield began as a riverside school of arts in 1912. Today it teaches across four faculties while keeping the promise it started with: no lecture hall so large that a lecturer cannot learn your name.</p>
+        <p>Students live and study on one compact campus — library, laboratories, studios and playing fields within a five-minute walk.</p>
+        <ul class="check-list">
+          <li>Research placements from the first year</li>
+          <li>Exchange agreements with 30 partner universities</li>
+          <li>Careers support for five years after graduation</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="programmes">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2 class="section-title">Programmes</h2>
+        <p class="section-sub">Four faculties, forty-two degrees. These are the most applied-for.</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="Filter programmes by faculty">
+        <button class="filter-chip is-active" data-filter="all">All</button>
+        <button class="filter-chip" data-filter="arts">Arts &amp; Humanities</button>
+        <button class="filter-chip" data-filter="science">Science &amp; Engineering</button>
+        <button class="filter-chip" data-filter="business">Business</button>
+        <button class="filter-chip" data-filter="health">Health</button>
+      </div>
+      <ul class="programme-grid" id="programme-grid"></ul>
+      <p class="empty-note" id="programme-empty" hidden>No programmes in this faculty yet — check back soon.</p>
+    </div>
+  </section>
+
+  <section class="section" id="faculty">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2 class="section-title">Faculty voices</h2>
+        <p class="section-sub">The people you will actually be taught by.</p>
+      </div>
+      <div class="quote-grid">
+        <figure class="quote-card reveal">
+          <blockquote>“First-year students run real experiments in my lab. Theory sticks when your hands are involved.”</blockquote>
+          <figcaption>Dr. Amara Osei · Chemistry</figcaption>
+        </figure>
+        <figure class="quote-card reveal">
+          <blockquote>“A seminar of twelve argues better than a hall of three hundred ever could.”</blockquote>
+          <figcaption>Prof. Daniel Reyes · Philosophy</figcaption>
+        </figure>
+        <figure class="quote-card reveal">
+          <blockquote>“Our nursing students train in the regional hospital from semester two.”</blockquote>
+          <figcaption>Sarah Lindqvist · Nursing</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark" id="admissions">
+    <div class="container admissions-grid">
+      <div class="reveal">
+        <h2 class="section-title">Admissions 2026</h2>
+        <p>Applications open 6 January and close 30 April. Decisions arrive within six weeks of a complete application.</p>
+        <ol class="steps-list">
+          <li><span>1</span>Submit the online form and transcripts.</li>
+          <li><span>2</span>Attend an interview or portfolio review for creative programmes.</li>
+          <li><span>3</span>Receive a decision and, if successful, an offer by post and email.</li>
+        </ol>
+      </div>
+      <div class="admissions-card reveal">
+        <h3>Key dates</h3>
+        <dl class="date-list">
+          <div><dt>Applications open</dt><dd>6 January 2026</dd></div>
+          <div><dt>Campus open day</dt><dd>14 March 2026</dd></div>
+          <div><dt>Application deadline</dt><dd>30 April 2026</dd></div>
+          <div><dt>Semester begins</dt><dd>7 September 2026</dd></div>
+        </dl>
+        <a class="btn btn-solid btn-block" href="#contact">Request a prospectus</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2 class="section-title">Campus news</h2>
+        <p class="section-sub">Recent announcements from the college.</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card reveal">
+          <p class="news-date">12 November 2025</p>
+          <h3>New engineering wing opens for spring term</h3>
+          <p>The Hartley Building adds three laboratories and a fabrication studio for student projects.</p>
+        </article>
+        <article class="news-card reveal">
+          <p class="news-date">28 October 2025</p>
+          <h3>Debate society reaches national finals</h3>
+          <p>The Northfield team argued the final motion in the capital last weekend, placing second overall.</p>
+        </article>
+        <article class="news-card reveal">
+          <p class="news-date">9 October 2025</p>
+          <h3>Scholarship fund grows by two hundred places</h3>
+          <p>Alumni giving this year funds two hundred additional means-tested scholarships for 2026 entrants.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="contact">
+    <div class="container contact-grid">
+      <div class="reveal">
+        <h2 class="section-title">Ask us anything</h2>
+        <p>The admissions office replies within two working days. You can also visit: Monday to Friday, 9am to 5pm.</p>
+        <address class="contact-details">
+          <p>12 Rivermead Road, Rivershire, RS1 4QN</p>
+          <p><a href="tel:+441234567890">+44 1234 567 890</a></p>
+          <p><a href="mailto:admissions@northfield.example">admissions@northfield.example</a></p>
+        </address>
+      </div>
+      <form class="contact-form reveal" id="contact-form" novalidate>
+        <div class="field">
+          <label for="f-name">Full name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required>
+          <p class="field-error" data-for="name" hidden>Please enter your name.</p>
+        </div>
+        <div class="field">
+          <label for="f-email">Email address</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required>
+          <p class="field-error" data-for="email" hidden>Please enter a valid email address.</p>
+        </div>
+        <div class="field">
+          <label for="f-message">Message</label>
+          <textarea id="f-message" name="message" rows="4" required></textarea>
+          <p class="field-error" data-for="message" hidden>Please write a short message.</p>
+        </div>
+        <button class="btn btn-solid" type="submit">Send enquiry</button>
+        <p class="form-status" id="form-status" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p class="footer-brand">Northfield College</p>
+    <nav aria-label="Footer">
+      <ul class="footer-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#programmes">Programmes</a></li>
+        <li><a href="#admissions">Admissions</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <p class="footer-note">Learn. Lead. Serve. — since 1912.</p>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
